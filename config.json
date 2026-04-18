@@ -1,0 +1,22 @@
+{
+  "model_type": "regression",
+  "input_schema": {
+    "shape": [null, 8],
+    "dtype": "float64",
+    "feature_names": [
+      "num_pools",
+      "num_dexes",
+      "avg_pool_size_usd",
+      "largest_pool_share",
+      "price_impact_10k_usd",
+      "cross_dex_spread",
+      "total_liquidity_usd",
+      "pool_age_days"
+    ]
+  },
+  "output_schema": {
+    "fragmentation_score": "float32"
+  },
+  "description": "Scores liquidity fragmentation across DEXes and pools for a token pair and predicts consolidation cost. Useful for liquidity providers and routing optimization.",
+  "tags": ["web3", "defi", "liquidity", "dex", "fragmentation"]
+}
